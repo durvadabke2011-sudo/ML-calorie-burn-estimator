@@ -1,0 +1,43 @@
+# 🔒 Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔒 Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# 🔒 Virtual Environment
+
+venv/
+env/
+ENV/
+
+# 🔒 VS Code settings
+
+.vscode/
+
+# 🔒 Streamlit cache
+
+.streamlit/
+
+# 🔒 System files
+
+.DS_Store
+Thumbs.db
+
+# 🔒 Logs
+
+*.log
+
+# 🔒 Model files (optional)
+
+*.pkl
+*.joblib
+
+
+# 🔒 Zip files
+
+*.zip
